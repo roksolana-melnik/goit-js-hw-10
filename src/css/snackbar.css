@@ -1,0 +1,64 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 320px;
+  padding: 40px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8c8c9e;
+}
+
+.form input[type='number'] {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 2px solid #4a4a58;
+  border-radius: 8px;
+  background: #1a1a2e;
+  color: #fff;
+}
+
+fieldset {
+  border: 2px solid #4a4a58;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+legend {
+  font-size: 14px;
+  font-weight: 600;
+  color: #8c8c9e;
+  padding: 0 6px;
+}
+
+fieldset label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.form button[type='submit'] {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #4e75ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form button[type='submit']:hover {
+  background: #3a5edb;
+}
